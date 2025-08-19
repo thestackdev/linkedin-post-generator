@@ -9,6 +9,8 @@ This comprehensive guide provides proven LinkedIn post templates and hooks to ma
 - **Get your team to engage** with posts to extend reach
 - **Focus on storytelling with "you"** instead of "we"
 - **Use emotion and connect** to audience problems
+- **Avoid "I just watched..." or "I just read..."** openings - start with more engaging hooks
+- **Skip credit sections** unless explicitly requested - focus on value delivery
 
 ---
 
@@ -155,15 +157,15 @@ You know that [acknowledgment of their situation]. But how do you [specific meas
 
 ### Template Structure:
 ```
-I just read "[Source/Study Title]"
-Their research team found that [surprising finding].
-[Explanation of why this matters]
+[Attention-grabbing statement about surprising finding]
+[Direct statement of the insight/research finding]
+[Explanation of why this matters/implications]
 ```
 
 ### Example Post:
-> I just read "The Startling Truth: How Cursing Impacts Sales" from Gong.
+> Recent research revealed something fascinating about cursing in sales calls.
 >
-> Their research team found that sellers saw up to an 8% increase in close rates when curse words were said on the call.
+> Sellers saw up to an 8% increase in close rates when curse words were said on the call.
 >
 > The cursing led to a small bond over breaking the rules, leading to trust which led to closed won deals.
 >
