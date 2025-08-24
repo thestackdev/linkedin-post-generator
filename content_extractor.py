@@ -16,7 +16,8 @@ from extractors import (
     YouTubeExtractor,
     LinkedInExtractor,
     SubstackExtractor,
-    MediumExtractor
+    MediumExtractor,
+    GenericWebExtractor
 )
 
 
@@ -28,7 +29,8 @@ class UniversalContentExtractor:
             YouTubeExtractor(),
             LinkedInExtractor(),
             SubstackExtractor(),
-            MediumExtractor()
+            MediumExtractor(),
+            GenericWebExtractor()  # Must be last as it's the fallback
         ]
     
     def extract_content(self, url: str, **kwargs) -> Dict[str, Any]:
@@ -50,7 +52,7 @@ class UniversalContentExtractor:
                 'success': False,
                 'source_type': 'unknown',
                 'url': url,
-                'error': f'No extractor found for URL: {url}. Supported sources: YouTube, LinkedIn, Substack, Medium'
+                'error': f'No extractor found for URL: {url}. Supported sources: YouTube, LinkedIn, Substack, Medium, Generic Web Pages'
             }
         
         # Extract content using the appropriate extractor
@@ -79,7 +81,7 @@ def main():
     import sys
     
     parser = argparse.ArgumentParser(
-        description='Extract content from various sources (YouTube, LinkedIn, Substack, Medium)',
+        description='Extract content from various sources (YouTube, LinkedIn, Substack, Medium, Generic Web)',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
@@ -88,6 +90,7 @@ Examples:
   %(prog)s "https://example.substack.com/p/article-title"
   %(prog)s "https://medium.com/@author/article-title-123"
   %(prog)s "https://newsletter.example.com/p/post-title" --format json
+  %(prog)s "https://example.com/blog/post-title"
         """
     )
     
